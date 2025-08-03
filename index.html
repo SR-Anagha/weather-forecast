@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EurOrbit – Weather Forecast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+  <div class="container">
+    <h1>🌍 European Weather Forecast</h1>
+    <div class="controls">
+      <select id="citySelect">
+        <option value="Paris">Paris</option>
+        <option value="London">London</option>
+        <option value="Berlin">Berlin</option>
+        <option value="Rome">Rome</option>
+        <option value="Madrid">Madrid</option>
+      </select>
+      <button onclick="getForecast()">Get Forecast</button>
+      <button onclick="toggleTheme()">🌗 Toggle Light/Dark</button>
+    </div>
+    <div id="loading" class="spinner hidden"></div>
+    <div id="forecast" class="forecast"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
